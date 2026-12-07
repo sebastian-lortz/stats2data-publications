@@ -10,7 +10,7 @@
 
 #### configs ####
 options(repos = c(CRAN = "https://ftp.belnet.be/mirror/CRAN/"))
-HPC <- TRUE
+HPC <- FALSE
 INSTALL = identical(Sys.getenv("S2D_INSTALL"), "1")
 job = 1
 n.jobs = 1
@@ -653,7 +653,6 @@ if (!HPC) {
 
      saveRDS(var_tbl, file.path(save_dir, "var_tbl"))
   }
-  var_tbl <- readRDS(file.path(save_dir, "var_tbl"))
   print(var_tbl)
 
   # heat data

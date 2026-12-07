@@ -9,10 +9,10 @@
 
 #### configs ####
 options(repos = c(CRAN = "https://ftp.belnet.be/mirror/CRAN/"))
-HPC <- TRUE
+HPC <- FALSE
 cov_check = FALSE
-run_vec <- TRUE
-run_mlr <- TRUE
+run_vec <- FALSE
+run_mlr <- FALSE
 
 # package install
 if (HPC) {
